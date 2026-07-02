@@ -1,0 +1,21 @@
+Company Remote Work Policy
+
+Employees may work remotely up to 3 days per week, subject to manager approval.
+Full-time remote arrangements require VP-level sign-off and are reviewed quarterly.
+
+Equipment Policy
+The company provides a laptop and a one-time $500 stipend for home office setup.
+Employees are responsible for maintaining a secure home network, including WPA2 or higher encryption.
+
+Expense Reimbursement
+All business expenses must be submitted within 30 days of the purchase date.
+Receipts are required for any expense over $25. Reimbursements are processed bi-weekly.
+
+Data Security
+All company laptops must have full-disk encryption enabled.
+Employees must not store confidential client data on personal devices.
+Any suspected data breach must be reported to IT Security within 1 hour of discovery.
+
+Vacation Policy
+Full-time employees accrue 15 vacation days per year, increasing to 20 after 3 years of tenure.
+Unused vacation days roll over up to a maximum of 5 days into the next calendar year.
